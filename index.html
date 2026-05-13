@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi Saya</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .box {
+            flex: 1 1 300px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        img {
+            display: block;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        button {
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header title="Judul Halaman">
+        <h1 id="judul">Profil Pribadi Saya</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- Profil -->
+        <div class="box" id="profil" title="Data Profil">
+            <h2>Data Diri</h2>
+
+            <!-- Gambar -->
+            <img src="gambar.jpeg" alt="Foto Profil" width="150" height="150">
+
+            <!-- Paragraf -->
+            <p><b>Nama Lengkap:</b> Nazwa Sabina</p>
+            <p><b>NIM:</b> 123456789</p>
+            <p><b>Hobi:</b> Membaca, Menonton, Coding</p>
+        </div>
+
+        <!-- Tabel Biodata -->
+        <div class="box" id="biodata" title="Tabel Biodata">
+            <h2>Biodata</h2>
+            <table>
+                <tr>
+                    <th>Nama</th>
+                    <td>Nazwa Sabina</td>
+                </tr>
+                <tr>
+                    <th>Tanggal Lahir</th>
+                    <td>01 Januari 2000</td>
+                </tr>
+                <tr>
+                    <th>Alamat</th>
+                    <td>Indonesia</td>
+                </tr>
+                <tr>
+                    <th>Email</th>
+                    <td>nazwa@email.com</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- List Hobi -->
+        <div class="box" id="hobi" title="Daftar Hobi">
+            <h2>Hobi & Aktivitas</h2>
+
+            <h4>Unordered List</h4>
+            <ul>
+                <li>Membaca</li>
+                <li>Menonton</li>
+                <li>Coding</li>
+            </ul>
+
+            <h4>Ordered List</h4>
+            <ol>
+                <li>Belajar</li>
+                <li>Olahraga</li>
+                <li>Istirahat</li>
+            </ol>
+        </div>
+
+        <!-- Form -->
+        <div class="box" id="form" title="Form Input">
+            <h2>Form Input</h2>
+
+            <form>
+                <label>Nama:</label>
+                <input type="text" name="nama">
+
+                <label>Email:</label>
+                <input type="email" name="email">
+
+                <label>Jenis Kelamin:</label>
+                <div>
+                    <input type="radio" name="jk" value="L"> Laki-laki
+                    <input type="radio" name="jk" value="P"> Perempuan
+                </div>
+
+                <label>Hobi:</label>
+                <div>
+                    <input type="checkbox" name="hobi" value="Membaca"> Membaca
+                    <input type="checkbox" name="hobi" value="Menonton"> Menonton
+                    <input type="checkbox" name="hobi" value="Coding"> Coding
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
